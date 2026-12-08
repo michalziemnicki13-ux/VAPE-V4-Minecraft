@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "vapev4",
+  "version": "${version}",
+  "name": "VAPE V4 Minecraft",
+  "description": "A singleplayer-focused Fabric utility mod with a dark red ClickGUI.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.vapev4.client.VapeV4Client"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
