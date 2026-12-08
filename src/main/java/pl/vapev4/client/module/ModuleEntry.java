@@ -25,6 +25,10 @@ public final class ModuleEntry {
         ModuleRegistry.save();
     }
 
+    public void setEnabledWithoutSaving(boolean enabled) {
+        this.enabled = implemented && enabled;
+    }
+
     public void toggle() {
         if (implemented) setEnabled(!enabled);
     }
