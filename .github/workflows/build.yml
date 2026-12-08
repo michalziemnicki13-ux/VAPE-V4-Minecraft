@@ -26,5 +26,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: VAPE-V4-Minecraft-Fabric-1.21.11
-          path: build/libs/*[! -dev].jar
+          path: |
+            build/libs/*.jar
+            !build/libs/*-sources.jar
           if-no-files-found: error
